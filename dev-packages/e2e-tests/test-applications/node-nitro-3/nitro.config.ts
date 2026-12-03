@@ -12,6 +12,7 @@ export default defineConfig({
     '/api/test-cache': './server/api/test-cache.ts',
     '/api/test-error': './server/api/test-error.ts',
     '/api/test-error-400': './server/api/test-error-400.ts',
+    '/api/test-error-ignored': './server/api/test-error-ignored.ts',
     '/api/test-param/:id': './server/api/test-param/[id].ts',
     '/api/test-static': './server/api/test-static.ts',
     '/api/test-task-error': './server/api/test-task-error.ts',
